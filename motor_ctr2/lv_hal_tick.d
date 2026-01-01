@@ -1,0 +1,10 @@
+motor_ctr2\lv_hal_tick.o: E:/kile5/keil5/LVGL/lvgl/8.3.10/src/hal/lv_hal_tick.c
+motor_ctr2\lv_hal_tick.o: ./RTE/LVGL/lv_conf_cmsis.h
+motor_ctr2\lv_hal_tick.o: E:\kile5\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+motor_ctr2\lv_hal_tick.o: .\RTE\_motor_ctr2\RTE_Components.h
+motor_ctr2\lv_hal_tick.o: .\RTE\_motor_ctr2\Pre_Include_Global.h
+motor_ctr2\lv_hal_tick.o: E:/kile5/keil5/LVGL/lvgl/8.3.10/src/hal/lv_hal_tick.h
+motor_ctr2\lv_hal_tick.o: E:/kile5/keil5/LVGL/lvgl/8.3.10/src/hal/../lv_conf_internal.h
+motor_ctr2\lv_hal_tick.o: E:/kile5/keil5/LVGL/lvgl/8.3.10/src/hal/../lv_conf_kconfig.h
+motor_ctr2\lv_hal_tick.o: E:\kile5\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+motor_ctr2\lv_hal_tick.o: E:\kile5\keil5\ARM\ARMCC\Bin\..\include\stddef.h
